@@ -30,8 +30,7 @@ Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
   * Coloco un trazo
   * Abro inkcut desde Extensions/Cutter-Plotter/InkCut-1.0
   * Aparece una ventana con este error:
-
-  ```
+```
 Traceback (most recent call last):
   File "inkcutext.py", line 71, in <module>
     effect.affect()
@@ -44,7 +43,7 @@ Traceback (most recent call last):
   File "/home/obijuan/.config/inkscape/extensions/inkcut/app/bin/device.py", line 27, in <module>
     import cups
 ImportError: No module named cups
-  ```
-  * Instalo el paquete python-cups
+```
+* Instalo el paquete python-cups
 
 
