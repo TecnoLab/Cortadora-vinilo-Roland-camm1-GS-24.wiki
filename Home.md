@@ -27,8 +27,8 @@ Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
 * La instalación es muy sencilla. Sólo hay que descomprimir el fichero .tar.gz en el directorio $HOME/.config/inkscape/extensions
 * Para probar el funcionamiento del software (sin máquina todavía), sigo las [instrucciones del tutorial de la web de inkcut](http://inkcut.sourceforge.net/pages/tutorial)
 
-  * Coloco un trazo
-  * Abro inkcut desde Extensions/Cutter-Plotter/InkCut-1.0
+  * Colocamos un trazo y lo seleccionamos
+  * Abrimos inkcut desde Extensions/Cutter-Plotter/InkCut-1.0
   * Aparece una ventana con este error:
 ```
 Traceback (most recent call last):
@@ -46,6 +46,10 @@ ImportError: No module named cups
 ```
 * Instalo el paquete **python-cups** (No venía en las especificaciones)
 * ¡Se abre la ventana de InkCut v1.0!
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/InkCut-01.png)
+
+
 
 
 
