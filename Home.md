@@ -20,3 +20,10 @@ Ambos modelos, GS-24 y GX-24 comparten el mismo juego de instrucciones: **CAMM-G
 
 ## 27-Marzo-2017
 
+Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
+
+* Nos conectamos a la [página índice del Inkcut](http://inkcut.sourceforge.net/)
+* La versión actual es la **1.0**: [Download](https://sourceforge.net/projects/inkcut/files/InkCut-1.0.tar.gz/download) (Fichero **InkCut-1.0.tar.gz**)
+
+
+
