@@ -46,5 +46,6 @@ Traceback (most recent call last):
 ImportError: No module named cups
 ```
 
+  * Instalo el paquete python-cups
 
 
