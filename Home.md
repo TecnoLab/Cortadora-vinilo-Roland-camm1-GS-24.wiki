@@ -63,7 +63,9 @@ Ha detectado una interfaz de **impresora USB** (No tiene conexion serie, como lo
 
 * Abrimos la configuración del sistema
 
-TODO
+TODO (falta por documentar)
+
+* **¡¡¡FUNCIONA!!! :-)**
 
 
 
