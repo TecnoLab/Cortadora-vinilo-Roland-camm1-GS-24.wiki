@@ -25,8 +25,22 @@ Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
 * Nos conectamos a la [página índice del Inkcut](http://inkcut.sourceforge.net/)
 * La versión actual es la **1.0**: [Download](https://sourceforge.net/projects/inkcut/files/InkCut-1.0.tar.gz/download) (Fichero **InkCut-1.0.tar.gz**)
 * La instalación es muy sencilla. Sólo hay que descomprimir el fichero .tar.gz en el directorio $HOME/.config/inkscape/extensions
+* Para probar el funcionamiento del software (sin máquina todavía), sigo las [instrucciones del tutorial de la web de inkcut](http://inkcut.sourceforge.net/pages/tutorial)
 
-
+```
+Traceback (most recent call last):
+  File "inkcutext.py", line 71, in <module>
+    effect.affect()
+  File "/usr/share/inkscape/extensions/inkex.py", line 268, in affect
+    self.effect()
+  File "inkcutext.py", line 47, in effect
+    from app.main import InkscapePlugin
+  File "/home/obijuan/.config/inkscape/extensions/inkcut/app/main.py", line 33, in <module>
+    from bin.device import Device
+  File "/home/obijuan/.config/inkscape/extensions/inkcut/app/bin/device.py", line 27, in <module>
+    import cups
+ImportError: No module named cups
+```
 
 
 
