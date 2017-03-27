@@ -24,6 +24,9 @@ Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
 
 * Nos conectamos a la [página índice del Inkcut](http://inkcut.sourceforge.net/)
 * La versión actual es la **1.0**: [Download](https://sourceforge.net/projects/inkcut/files/InkCut-1.0.tar.gz/download) (Fichero **InkCut-1.0.tar.gz**)
+* La instalación es muy sencilla. Sólo hay que descomprimir el fichero .tar.gz en el directorio $HOME/.config/inkscape/extensions
+
+
 
 
 
