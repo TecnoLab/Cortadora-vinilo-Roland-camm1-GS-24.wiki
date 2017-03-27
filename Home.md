@@ -1,7 +1,7 @@
 # LOG y pruebas
 
 * Cortadora recibida: Viernes, 24-Marzo-2017
-* Modelo: Rolan CAMM-1 GS-24
+* Modelo: [Roland CAMM-1 GS-24](https://www.rolanddga.com/products/vinyl-cutters/camm-1-gs-24-desktop-vinyl-cutter/specifications)
 * Proyecto importante: [Inkcut](http://inkcut.sourceforge.net/), Cómo cortar desde inkscape, en linux
 
 Entre la lista de cortadoras soportadas, están las siguientes:
