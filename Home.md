@@ -27,6 +27,10 @@ Para hacer pruebas, vamos a empezar con la **instalación del Inkcut**
 * La instalación es muy sencilla. Sólo hay que descomprimir el fichero .tar.gz en el directorio $HOME/.config/inkscape/extensions
 * Para probar el funcionamiento del software (sin máquina todavía), sigo las [instrucciones del tutorial de la web de inkcut](http://inkcut.sourceforge.net/pages/tutorial)
 
+  * Coloco un trazo
+  * Abro inkcut desde Extensions/Cutter-Plotter/InkCut-1.0
+  * Aparece una ventana con este error:
+
 ```
 Traceback (most recent call last):
   File "inkcutext.py", line 71, in <module>
