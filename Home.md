@@ -51,9 +51,11 @@ ImportError: No module named cups
 
 ### Pruebas con el Driver
 
-Conecto el ordenador linux a la cortadora, y desde un terminal ejecuto dmesg para ver si ha detectado algo:
+Conecto el ordenador linux a la cortadora, y desde un terminal ejecuto **dmesg** para ver si ha detectado algo:
 
 ```
+$ dmesg
+[...]
 [14003.096638] usblp 2-1:1.0: usblp1: USB Bidirectional printer dev 8 if 0 alt 0 proto 2 vid 0x0B75 pid 0x0405
 [16576.789012] usblp1: removed
 [16584.793289] usblp 2-1:1.0: usblp1: USB Bidirectional printer dev 8 if 0 alt 0 proto 2 vid 0x0B75 pid 0x0405 
