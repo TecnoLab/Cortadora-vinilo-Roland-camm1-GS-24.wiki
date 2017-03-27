@@ -44,6 +44,9 @@ Traceback (most recent call last):
     import cups
 ImportError: No module named cups
 ```
-* Instalo el paquete python-cups
+* Instalo el paquete **python-cups** (No venía en las especificaciones)
+* ¡Se abre la ventana de InkCut v1.0!
+
+
 
 
