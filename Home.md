@@ -23,6 +23,12 @@ TODO: Los pasos a seguir son: ...
 
 Partimos de un ordenador con [GNU/Linux Ubuntu 16.04](https://www.ubuntu.com/desktop) Instalado. El primer paso es instalar el programa [Inkscape](https://inkscape.or) (Se puede hacer directamente desde Ubuntu software)
 
+## Instalación de dependencias
+
+```
+sudo apt install python-gtk2 python-serial librsvg2-common python-cups
+```
+
 ## Instalación de InkCut
 
 * Descargar el paquete [InkCut-1.0.tar.gz](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/download/InkCut-1.0.tar.gz)
