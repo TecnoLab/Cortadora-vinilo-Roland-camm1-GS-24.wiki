@@ -2,7 +2,7 @@
 
 En esta documentación se describe la **puesta en marcha** y uso de la **cortadora de vinilo** [Roland CAMM-1 GS-24](https://www.rolanddga.com/products/vinyl-cutters/camm-1-gs-24-desktop-vinyl-cutter/specifications) usando **sólo herramientas libres**
 
-TODO: Manual de usuario de la Rolan GS-24
+[Manual de usuario de la Rolan GS-24](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/download/gs-24_use_en.pdf) (En inglés)
 
 # Software
 
@@ -22,7 +22,7 @@ Partimos de un ordenador con [GNU/Linux Ubuntu 16.04](https://www.ubuntu.com/des
 
 ## Instalación de InkCut
 
-* Descargar el 
+* Descargar el paquete [InkCut-1.0.tar.gz](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/download/InkCut-1.0.tar.gz)
 
 # LOG y pruebas
 
