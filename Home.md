@@ -128,7 +128,11 @@ Terminaremos de configurar Inkcut y haremos nuestro primer corte
 
 ## Lanzando Inkcut
 
-TODO
+Lo primero que hacemos es abrir **un Inkscape nuevo**. Si ya teníamos abierto uno, lo cerramos y lo volvemos a abrir
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-09.jpg)
+
+
 
 
 
