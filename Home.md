@@ -46,7 +46,11 @@ $ sudo apt install python-gtk2 python-serial librsvg2-common python-cups
   * Una forma es desde la línea de comandos, ejecutando:
 
 ```
+tecnolab05@TecnoLab05 ~
+$ tar -xzvf Descargas/InkCut-1.0.tar.gz -C .config/inkscape/extensions/
 ```
+
+También se puede hacer gráficamente. Para ello abrir el gestor de archivos e ir al directorio de Descargas
 
 # LOG y pruebas
 
