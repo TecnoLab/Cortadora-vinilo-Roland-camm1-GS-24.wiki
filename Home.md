@@ -1,3 +1,5 @@
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/roland-camm1-gs-24-picture-01.jpg)
+
 # Introducción
 
 En esta documentación se describe la **puesta en marcha** y uso de la **cortadora de vinilo** [Roland CAMM-1 GS-24](https://www.rolanddga.com/products/vinyl-cutters/camm-1-gs-24-desktop-vinyl-cutter/specifications) usando **sólo herramientas libres**
