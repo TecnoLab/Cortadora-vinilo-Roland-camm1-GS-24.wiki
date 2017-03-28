@@ -110,7 +110,17 @@ Como controlador elejimos también el que viene por defecto: **Text-only (recome
 
 Nos aparece la **información** por defecto de la impresora. La cambiamos poniendo lo que nos interese. En el **Tecnolab** hemos puesto:
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-06.jpg)
 
+El primer nombre es muy importante: **Cortadora-vinilo**. Es el que nos describe la cortadora y lo necesitaremos para su configuración desde inkcut. Le damos a **Aplicar**
+
+Nos preguntará si queremos imprimir una página de prueba. **Decimos que NO**, dándole a **Cancelar**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-07.jpg)
+
+Nos apacerá nuestra **cortadora** como una impresora más
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-08.jpg)
 
 # LOG y pruebas
 
