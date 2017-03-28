@@ -98,7 +98,9 @@ Le damos al **botón de añadir**
 
 Al cabo de unos segundos, en la parte de **Dispositivos**, nos aparecerá la cortadora como **Roland GS-24(A)**. La seleccionamos y le damos a **Adelante**
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-03.jpg)
 
+Elegimos el controlador que viene por defecto: **Generic (Recomendado)** y pinchamos en **Adelante**
 
 
 
