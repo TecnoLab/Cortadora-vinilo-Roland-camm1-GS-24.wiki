@@ -87,8 +87,14 @@ Seleccionamos el fichero **inkcutext1.inx** y la **carpeta inkcut** y los arrast
 
 ## Instalación/Configuración del driver de la cortadora
 
-* **Encendemos** la cortadora y la **conectar al ordenador** a través del **cable USB** que trae
-* 
+* **Encendemos** la cortadora y la **conectamos al ordenador** a través del **cable USB** que trae
+* Abrimos la ventana de la **configuración del sistema** y pinchamos en el **icono de impresoras**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-01.jpg)
+
+Le damos al **botón de añadir**
+
+
 
 # LOG y pruebas
 
