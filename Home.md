@@ -75,6 +75,16 @@ Nos aparecerá el **directorio .config**, entre otros
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-05.jpg)
 
+Navegamos hasta el directorio **.config/inkscape/extensions**, que estará **vacío** salvo que hayamos intalado previamente alguna otra extensión de inkscape
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-05.jpg)
+
+Seleccionamos el fichero **inkcutext1.inx** y la **carpeta inkcut** y los arrastramos al directorio .config/inkscape/extensions 
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-07.jpg)
+
+¡Ya tenemos el software de corte instalado!
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
