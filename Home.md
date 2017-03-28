@@ -132,7 +132,7 @@ Lo primero que hacemos es abrir **un Inkscape nuevo**. Si ya teníamos abierto u
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-09.jpg)
 
-
+TODO
 
 
 
