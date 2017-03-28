@@ -25,7 +25,7 @@ Partimos de un ordenador con [GNU/Linux Ubuntu 16.04](https://www.ubuntu.com/des
 
 ## Instalación de dependencias
 
-Los paquetes que se necesitan tener instalados en ubuntu 16.04 para ejcutar el software de la cortadora son:
+Los paquetes que se necesitan tener instalados en **ubuntu 16.04** para ejcutar el software de la cortadora son:
 
 * **python-gtk2**
 * **python-serial**
@@ -41,6 +41,12 @@ $ sudo apt install python-gtk2 python-serial librsvg2-common python-cups
 ## Instalación de InkCut
 
 * Descargar el paquete [InkCut-1.0.tar.gz](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/download/InkCut-1.0.tar.gz)
+
+* Descomprimirlo en el directorio **.config/inkscape/extensions**, en el Home del usuario
+** Una forma es desde la línea de comandos, ejecutando:
+
+```
+```
 
 # LOG y pruebas
 
