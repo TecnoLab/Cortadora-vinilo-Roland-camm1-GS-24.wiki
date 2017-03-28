@@ -1,3 +1,29 @@
+# Introducción
+
+En esta documentación se describe la **puesta en marcha** y uso de la **cortadora de vinilo** [Roland CAMM-1 GS-24](https://www.rolanddga.com/products/vinyl-cutters/camm-1-gs-24-desktop-vinyl-cutter/specifications) usando **sólo herramientas libres**
+
+TODO: Manual de usuario de la Rolan GS-24
+
+# Software
+
+* **Sistema operativo**: GNU/Linux Ubuntu 16.04
+* **Programa de diseño 2D**: [Inkscape](https://inkscape.or) (Versión 0.91)
+* **Software de cortado**: [Inkcut](http://inkcut.sourceforge.net/) (Versión 1.0). Extensión para Inkscape
+
+# Instalación
+
+Se describen los pasos para la instalación del software de gestión de la cortadora
+
+TODO: Los pasos a seguir son: ...
+
+## Punto de partida
+
+Partimos de un ordenador con [GNU/Linux Ubuntu 16.04](https://www.ubuntu.com/desktop) Instalado. El primer paso es instalar el programa [Inkscape](https://inkscape.or) (Se puede hacer directamente desde Ubuntu software)
+
+## Instalación de InkCut
+
+* Descargar el 
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
