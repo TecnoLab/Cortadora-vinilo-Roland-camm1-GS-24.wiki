@@ -59,6 +59,14 @@ Pulsamos el botón derecho sobre el fichero **InkCut-1.0.tar.gz** y pinchamos en
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-02.jpg)
 
+Se crea una carpeta nueva: **InkCut-1.0**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-03.jpg)
+
+Entramos en ella
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
