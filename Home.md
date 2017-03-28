@@ -42,7 +42,7 @@ $ sudo apt install python-gtk2 python-serial librsvg2-common python-cups
 
 * Descargar el paquete [InkCut-1.0.tar.gz](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/download/InkCut-1.0.tar.gz)
 
-* Descomprimirlo en el directorio **.config/inkscape/extensions**, en el Home del usuario  
+* Descomprimirlo en el directorio **.config/inkscape/extensions**, en el *Home* del usuario  
   * Una forma es desde la línea de comandos, ejecutando:
 
 ```
