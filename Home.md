@@ -53,6 +53,10 @@ $ tar -xzvf Descargas/InkCut-1.0.tar.gz -C .config/inkscape/extensions/
 
 **La otra forma** es hacerlo gráficamente. Abrir el gestor de archivos e ir al directorio de **Descargas**
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-01.jpg)
+
+
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
