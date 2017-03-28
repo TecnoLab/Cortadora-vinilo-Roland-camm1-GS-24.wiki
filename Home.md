@@ -96,7 +96,7 @@ Le damos al **botón de añadir**
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-02.jpg)
 
-Al cabo de unos segundos, en la parte de Dispositivos, nos aparecerá la cortadora como **Roland GS-24(A)**. La seleccionamos y le damos a **Adelante**
+Al cabo de unos segundos, en la parte de **Dispositivos**, nos aparecerá la cortadora como **Roland GS-24(A)**. La seleccionamos y le damos a **Adelante**
 
 
 
