@@ -6,6 +6,10 @@ En esta documentación se describe la **puesta en marcha** y uso de la **cortado
 
 # Software
 
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/logos-software-libre.png|width=200px]] | **Sistema Operativo**: [Ubuntu GNU/Linux](https://es.wikipedia.org/wiki/Ubuntu) (16.04)
+|----------|-----------|
+| [[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/inkscape_logo.png|width=200px]]  | **Dibujo 2D, vectorial**: [Inkscape](https://inkscape.org/es/) (0.91)
+
 * **Sistema operativo**: GNU/Linux Ubuntu 16.04
 * **Programa de diseño 2D**: [Inkscape](https://inkscape.or) (Versión 0.91)
 * **Software de cortado**: [Inkcut](http://inkcut.sourceforge.net/) (Versión 1.0). Extensión para Inkscape
