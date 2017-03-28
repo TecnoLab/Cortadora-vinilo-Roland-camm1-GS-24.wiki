@@ -67,6 +67,10 @@ Entramos en ella
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
 
+Abrimos un nuevo navegador de archivos y pulsamos **Ctrl-H** para ver los **ficheros ocultos**. Nos aparecerá el **directorio .config**, entre otros
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
