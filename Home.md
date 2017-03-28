@@ -102,7 +102,9 @@ Al cabo de unos segundos, en la parte de **Dispositivos**, nos aparecerá la cor
 
 Elegimos el controlador que viene por defecto: **Generic (Recomendado)** y pinchamos en **Adelante**
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-04.jpg)
 
+Como controlador elejimos también el que viene por defecto: **Text-only (recomendado)** / **Generic text-only printer**
 
 # LOG y pruebas
 
