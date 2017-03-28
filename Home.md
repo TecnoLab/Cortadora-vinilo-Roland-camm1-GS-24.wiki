@@ -55,7 +55,9 @@ $ tar -xzvf Descargas/InkCut-1.0.tar.gz -C .config/inkscape/extensions/
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-01.jpg)
 
+Pulsamos el botón derecho sobre el fichero **InkCut-1.0.tar.gz** y pinchamos en la opción de **Extraer aquí**
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-02.jpg)
 
 # LOG y pruebas
 
