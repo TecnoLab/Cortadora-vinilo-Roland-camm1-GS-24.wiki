@@ -85,6 +85,10 @@ Seleccionamos el fichero **inkcutext1.inx** y la **carpeta inkcut** y los arrast
 
 ¡Ya tenemos el software de corte instalado!
 
+## Instalación/Configuración del driver de la cortadora
+
+TODO
+
 # LOG y pruebas
 
 ## 24-Marzo-2017
