@@ -73,7 +73,7 @@ Abrimos un nuevo navegador de archivos y le damos a la opción Ver/Mostrar Archi
 
 Nos aparecerá el **directorio .config**, entre otros
 
-![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-05.jpg)
 
 # LOG y pruebas
 
