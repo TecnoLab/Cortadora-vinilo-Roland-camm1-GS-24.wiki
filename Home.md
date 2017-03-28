@@ -67,7 +67,11 @@ Entramos en ella
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
 
-Abrimos un nuevo navegador de archivos y pulsamos **Ctrl-H** para ver los **ficheros ocultos**. Nos aparecerá el **directorio .config**, entre otros
+Abrimos un nuevo navegador de archivos y le damos a la opción Ver/Mostrar Archivos Ocultos (o pulsar directamente **Ctrl-H**) para ver los **ficheros ocultos**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04-bis.jpg)
+
+Nos aparecerá el **directorio .config**, entre otros
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Instalacion-04.jpg)
 
