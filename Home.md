@@ -87,7 +87,8 @@ Seleccionamos el fichero **inkcutext1.inx** y la **carpeta inkcut** y los arrast
 
 ## Instalación/Configuración del driver de la cortadora
 
-TODO
+* **Encendemos** la cortadora y la **conectar al ordenador** a través del **cable USB** que trae
+* 
 
 # LOG y pruebas
 
