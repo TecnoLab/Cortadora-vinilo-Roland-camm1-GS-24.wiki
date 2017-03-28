@@ -100,11 +100,17 @@ Al cabo de unos segundos, en la parte de **Dispositivos**, nos aparecerá la cor
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-03.jpg)
 
-Elegimos el controlador que viene por defecto: **Generic (Recomendado)** y pinchamos en **Adelante**
+Elegimos la impresora que viene por defecto: **Generic (Recomendado)** y pinchamos en **Adelante**
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-04.jpg)
 
-Como controlador elejimos también el que viene por defecto: **Text-only (recomendado)** / **Generic text-only printer**
+Como controlador elejimos también el que viene por defecto: **Text-only (recomendado)** / **Generic text-only printer** y pinchamos en **Adelante**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-05.jpg)
+
+Nos aparece la **información** por defecto de la impresora. La cambiamos poniendo lo que nos interese. En el **Tecnolab** hemos puesto:
+
+
 
 # LOG y pruebas
 
