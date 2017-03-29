@@ -167,7 +167,13 @@ En esta foto se puede ver el triángulo de prueba obtenido, cortado en vinilo ne
 
 # Consideraciones a tener en cuenta
 
+* Los dibujos deben **convertirse a trayectos**. Por ejemplo si se hace un círculo, un rectángulo, estrella, etc... hay que seleccionar la figura y darle a la opción **Trayecto/objeto a trayecto**
+
 TODO
+
+* Textos
+* Textos dentro de círculos...
+
 
 # Autor
 
