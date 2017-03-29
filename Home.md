@@ -132,6 +132,12 @@ Lo primero que hacemos es abrir **un Inkscape nuevo**. Si ya teníamos abierto u
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-09.jpg)
 
+Creamos una figura con **contorno cerrado**, como por ejemplo un triángulo (Algo sencillo para probar)
+, usando la herramienta de dibujar trazos. Lo seleccionamos
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-10.jpg)
+
+
 TODO
 
 
