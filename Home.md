@@ -137,8 +137,14 @@ Creamos una figura con **contorno cerrado**, como por ejemplo un triángulo (Alg
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-10.jpg)
 
+Nos vamos a la opción **Extensiones/Cutter/ploter** y ejecutamos **InkCut v1.0**
 
-TODO
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-11.jpg)
+
+Nos aparecerá la ventana de InkCut. Lo primero que haremos será **configurar la cortadora**. Esto sólo hay que hacerlo la primera vez. Pinchamos en el botón de ***propiedades** de la parte superior derecha
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-12.jpg)
+
 
 
 
