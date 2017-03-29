@@ -145,7 +145,21 @@ Nos aparecerá la ventana de InkCut. Lo primero que haremos será **configurar l
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-12.jpg)
 
+En la ventana que aparece, pinchamos en el desplegable que pone **Interface**. Por defecto está señalado el interfaz **Serial**
 
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-13.jpg)
+
+Lo cambiamos a **Printer** y en de printer, debajo, seleccionamos la cortadora: **Cortadora-vinilo**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-14.jpg)
+
+Pinchamos en el botón de **Guardar** y volvemos a la ventana principal del InkCut. Ya estamos listos para hacer la primera prueba. Encendemos la cortadora, seleccionamos el material y el punto de origen y le damos al botón que pone **Plot Path**
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-15.jpg)
+
+En la ventana que aparece, pinchamos en **Send**. ¡La máquina empezará a cortar!
+
+![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-16.jpg)
 
 
 # LOG y pruebas
