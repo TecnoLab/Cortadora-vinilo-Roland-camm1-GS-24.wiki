@@ -157,7 +157,11 @@ Pinchamos en el botón de **Guardar** y volvemos a la ventana principal del InkC
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-15.jpg)
 
-En la ventana que aparece, pinchamos en **Send**. ¡La máquina empezará a cortar!
+En la ventana que aparece, pinchamos en **Send**
+
+
+
+ ¡La máquina empezará a cortar!
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-16.jpg)
 
