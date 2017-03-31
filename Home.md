@@ -161,7 +161,7 @@ En la ventana que aparece, pinchamos en **Send** ¡La máquina empezará a corta
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/Configurtacion-16.png)
 
-En esta foto se puede ver el triángulo de prueba obtenido, cortado en vinilo negro, para pegar:
+En esta foto se puede ver el **triángulo de prueba** obtenido, cortado en **vinilo negro**, para pegar:
 
 ![](https://github.com/TecnoLab/Cortadora-vinilo-Roland-camm1-GS-24/raw/master/wiki/images/instalacion/triangulo-prueba.jpg)
 
